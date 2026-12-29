@@ -14,7 +14,7 @@ A MuseScore Studio 4 extension for engraving Sprechgesang notation. It places th
 
 ## Example
 
-![Comparison of small (80%) and standard Sprechgesang symbol sizes](Sprechgesang.webp?v=2)
+![Comparison of small (80%) and standard Sprechgesang symbol sizes](Sprechgesang-02.webp)
 
 ## Installation
 
